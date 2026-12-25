@@ -34,19 +34,23 @@ An open-source platform for constructing and analysing residue-level protein con
 - Interactive 3D structural mapping using Python, Biopython, Streamlit and NetworkX.
 - Published in *Frontiers in Bioinformatics* (2026).
 
+
 <p align="left">
   <a href="https://lactdr5rfibhg9m5tmamwg.streamlit.app/">
     <img src="https://raw.githubusercontent.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-/main/icon.png"
          width="32" align="center" alt="PCNE"/>
-    &nbsp; Launch App
   </a>
+  &nbsp;&nbsp;
+  <a href="https://lactdr5rfibhg9m5tmamwg.streamlit.app/">Launch App</a>
   &nbsp;&nbsp; · &nbsp;&nbsp;
   <a href="https://github.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-">
     <img src="https://img.icons8.com/ios-glyphs/50/181717/github.png"
          width="20" align="center" alt="GitHub"/>
-    &nbsp; GitHub Repo
   </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-">GitHub Repo</a>
 </p>
+
 
 
 ### MspA Nanopore–Lipid Interactions
@@ -93,26 +97,28 @@ Ganapathy, A., Krishnan, S. V., & Isaac, A. E. (2026).
 **Simulation & Development:** GROMACS · Martini 3 · COMSOL Multiphysics · Git · GitHub · Streamlit · Ubuntu
 
 
+
 ## Connect
 
 <p align="left">
   <a href="https://github.com/akhuuu2303">
-    <img src="https://img.icons8.com/ios-filled/50/181717/github.png"
-         width="19" align="center" alt="GitHub"/>
-    &nbsp; github.com/akhuuu2303
+    <img src="https://img.icons8.com/ios-filled/50/181717/github.png" width="19" align="center" alt="GitHub"/>
   </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/akhuuu2303">github.com/akhuuu2303</a>
   <br/>
   <a href="https://www.linkedin.com/in/akhurath-ganapathy-73b699346/">
-    <img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin.png"
-         width="19" align="center" alt="LinkedIn"/>
-    &nbsp; linkedin.com/in/akhurath-ganapathy-73b699346
+    <img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin.png" width="19" align="center" alt="LinkedIn"/>
   </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/akhurath-ganapathy-73b699346/">linkedin.com/in/akhurath-ganapathy-73b699346</a>
   <br/>
   <a href="mailto:akhurath2303@gmail.com">
-    <img src="https://img.icons8.com/ios-filled/50/EA4335/gmail-new.png"
-         width="19" align="center" alt="Gmail"/>
-    &nbsp; akhurath2303@gmail.com
+    <img src="https://img.icons8.com/ios-filled/50/EA4335/gmail-new.png" width="19" align="center" alt="Gmail"/>
   </a>
+  &nbsp;&nbsp;
+  <a href="mailto:akhurath2303@gmail.com">akhurath2303@gmail.com</a>
 </p>
+
 
 
