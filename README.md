@@ -99,17 +99,20 @@ Git · GitHub · Streamlit · Ubuntu
 ---
 
 
+
 ## Connect
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/akhuuu2303">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://cdn.simpleicons.org/github/181717" width="25" alt="GitHub"/>
   </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/akhurath-ganapathy-73b699346/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="25" alt="LinkedIn"/>
   </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:akhurath2303@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="25" alt="Gmail"/>
   </a>
 </p>
 
