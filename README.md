@@ -36,7 +36,10 @@ An open-source platform for constructing and analysing residue-level protein con
 
 <p align="left">
   <a href="https://lactdr5rfibhg9m5tmamwg.streamlit.app/">
-    <img src="https://raw.githubusercontent.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-/main/icon.png" width="20" align="center" alt="PCNE"/>
+    <img src="https://raw.githubusercontent.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-/main/icon.png"
+     width="32"
+     align="center"
+     alt="PCNE"/>
     &nbsp;Launch PCNE
   </a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
