@@ -101,7 +101,3 @@ Ganapathy, A., Krishnan, S. V., & Isaac, A. E. (2026).
   </a>
 </p>
 
-
-
-
-*Interested in mechanistic approaches to understanding biological systems through physics, mathematics and computation.*
