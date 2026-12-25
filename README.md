@@ -68,9 +68,7 @@ Numerical modelling of heat transport in biological tissue using the Pennes bioh
 
 Ganapathy, A., Krishnan, S. V., & Isaac, A. E. (2026).
 
-*Frontiers in Bioinformatics*.
-
-[DOI: 10.3389/fbinf.2026.1870542](https://doi.org/10.3389/fbinf.2026.1870542)
+*Frontiers in Bioinformatics*. [DOI: 10.3389/fbinf.2026.1870542](https://doi.org/10.3389/fbinf.2026.1870542)
 
 ---
 ## Technical Stack
