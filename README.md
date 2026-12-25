@@ -70,33 +70,14 @@ Ganapathy, A., Krishnan, S. V., & Isaac, A. E. (2026).
 
 ---
 
+
 ## Technical Stack
 
-**Programming Languages**
+**Languages:** Python · R · Java | **Scientific Computing:** NumPy · SciPy · pandas · Matplotlib · scikit-learn
 
-Python · R · Java
+**ML & Computational Biology:** PyTorch · PyTorch Geometric · Biopython · NetworkX | **Simulation & Development:** GROMACS · Martini 3 · COMSOL · Git · Ubuntu · Streamlit
 
-**Scientific Computing**
 
-NumPy · SciPy · pandas · Matplotlib · scikit-learn
-
-**Machine Learning**
-
-PyTorch · PyTorch Geometric
-
-**Computational Biology**
-
-Biopython · NetworkX
-
-**Simulation & Modelling**
-
-GROMACS · Martini 3 · COMSOL Multiphysics
-
-**Development**
-
-Git · GitHub · Streamlit · Ubuntu
-
----
 
 
 
@@ -104,17 +85,18 @@ Git · GitHub · Streamlit · Ubuntu
 
 <p align="center">
   <a href="https://github.com/akhuuu2303">
-    <img src="https://cdn.simpleicons.org/github/181717" width="25" alt="GitHub"/>
+    <img src="https://img.icons8.com/ios-filled/50/181717/github.png" width="23" alt="GitHub"/>
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/akhurath-ganapathy-73b699346/">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="25" alt="LinkedIn"/>
+    <img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin.png" width="23" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:akhurath2303@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="25" alt="Gmail"/>
+    <img src="https://img.icons8.com/ios-filled/50/EA4335/gmail-new.png" width="23" alt="Gmail"/>
   </a>
 </p>
+
 
 
 *Interested in mechanistic approaches to understanding biological systems through physics, mathematics and computation.*
