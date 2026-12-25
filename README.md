@@ -25,15 +25,26 @@ I enjoy connecting physical principles with biological phenomena through mathema
 ## Selected Research
 
 
+
 ### Protein Contact Network Explorer (PCNE)
 
 An open-source platform for constructing and analysing residue-level protein contact networks from PDB structures.
 
 - Multi-scale residue representations, network centrality and Leiden community detection.
-- Interactive 3D structural mapping and analysis using Python, Biopython, Streamlit and NetworkX.
+- Interactive 3D structural mapping using Python, Biopython, Streamlit and NetworkX.
 - Published in *Frontiers in Bioinformatics* (2026).
 
-**[Launch PCNE](https://lactdr5rfibhg9m5tmamwg.streamlit.app/) · [Source Code](https://github.com/akhuuu2303)**
+<p align="left">
+  <a href="https://lactdr5rfibhg9m5tmamwg.streamlit.app/">
+    <img src="https://raw.githubusercontent.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-/main/icon.png" width="20" align="center" alt="PCNE"/>
+    &nbsp;Launch PCNE
+  </a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-">
+    Source Code
+  </a>
+</p>
+
 
 
 ### MspA Nanopore–Lipid Interactions
