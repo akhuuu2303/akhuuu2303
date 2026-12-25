@@ -69,17 +69,13 @@ Ganapathy, A., Krishnan, S. V., & Isaac, A. E. (2026).
 [DOI: 10.3389/fbinf.2026.1870542](https://doi.org/10.3389/fbinf.2026.1870542)
 
 ---
-
-
 ## Technical Stack
 
-**Languages:** Python · R · Java | **Scientific Computing:** NumPy · SciPy · pandas · Matplotlib · scikit-learn
+**Programming & Scientific Computing:** Python · R · Java · NumPy · SciPy · pandas · Matplotlib · scikit-learn
 
-**ML & Computational Biology:** PyTorch · PyTorch Geometric · Biopython · NetworkX | **Simulation & Development:** GROMACS · Martini 3 · COMSOL · Git · Ubuntu · Streamlit
+**Machine Learning & Computational Biology:** PyTorch · PyTorch Geometric · Biopython · NetworkX
 
-
-
-
+**Simulation & Development:** GROMACS · Martini 3 · COMSOL Multiphysics · Git · GitHub · Streamlit · Ubuntu
 
 ## Connect
 
