@@ -24,13 +24,17 @@ I enjoy connecting physical principles with biological phenomena through mathema
 
 ## Selected Research
 
+
 ### Protein Contact Network Explorer (PCNE)
 
 An open-source platform for constructing and analysing residue-level protein contact networks from PDB structures.
 
-- Multi-scale residue representations and network centrality.
-- Leiden community detection and interactive 3D structural mapping.
+- Multi-scale residue representations, network centrality and Leiden community detection.
+- Interactive 3D structural mapping and analysis using Python, Biopython, Streamlit and NetworkX.
 - Published in *Frontiers in Bioinformatics* (2026).
+
+**[Launch PCNE](https://lactdr5rfibhg9m5tmamwg.streamlit.app/) · [Source Code](https://github.com/akhuuu2303)**
+
 
 ### MspA Nanopore–Lipid Interactions
 
@@ -77,21 +81,26 @@ Ganapathy, A., Krishnan, S. V., & Isaac, A. E. (2026).
 
 **Simulation & Development:** GROMACS · Martini 3 · COMSOL Multiphysics · Git · GitHub · Streamlit · Ubuntu
 
+
 ## Connect
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/akhuuu2303">
-    <img src="https://img.icons8.com/ios-filled/50/181717/github.png" width="23" alt="GitHub"/>
+    <img src="https://img.icons8.com/ios-filled/50/181717/github.png" width="17" align="center" alt="GitHub"/>
+    &nbsp;github.com/akhuuu2303
   </a>
-  &nbsp;&nbsp;&nbsp;
+  <br/>
   <a href="https://www.linkedin.com/in/akhurath-ganapathy-73b699346/">
-    <img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin.png" width="23" alt="LinkedIn"/>
+    <img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin.png" width="17" align="center" alt="LinkedIn"/>
+    &nbsp;linkedin.com/in/akhurath-ganapathy-73b699346
   </a>
-  &nbsp;&nbsp;&nbsp;
+  <br/>
   <a href="mailto:akhurath2303@gmail.com">
-    <img src="https://img.icons8.com/ios-filled/50/EA4335/gmail-new.png" width="23" alt="Gmail"/>
+    <img src="https://img.icons8.com/ios-filled/50/EA4335/gmail-new.png" width="17" align="center" alt="Gmail"/>
+    &nbsp;akhurath2303@gmail.com
   </a>
 </p>
+
 
 
 
