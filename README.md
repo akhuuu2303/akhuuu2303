@@ -1,4 +1,5 @@
 
+
 # Akhurath Ganapathy
 
 ### Computational Biology | Computational Biophysics | Mathematical Modelling
@@ -24,6 +25,7 @@ I enjoy connecting physical principles with biological phenomena through mathema
 ## Selected Research
 
 ### Protein Contact Network Explorer (PCNE)
+
 An open-source platform for constructing and analysing residue-level protein contact networks from PDB structures.
 
 - Multi-scale residue representations and network centrality.
@@ -31,6 +33,7 @@ An open-source platform for constructing and analysing residue-level protein con
 - Published in *Frontiers in Bioinformatics* (2026).
 
 ### MspA Nanopore–Lipid Interactions
+
 Coarse-grained molecular dynamics investigation of membrane organisation around the MspA-M2 nanopore.
 
 - Martini 3 simulations using GROMACS.
@@ -38,13 +41,15 @@ Coarse-grained molecular dynamics investigation of membrane organisation around 
 - Benchmarking annular lipid organisation against experimental structural data.
 
 ### Protein Energetic Frustration Prediction
+
 Graph neural network framework for predicting residue-pair energetic frustration.
 
 - AWSEM-derived energetic frustration labels.
-- Protein structure processing and graph construction across non-redundant PISCES structures.
+- Protein structure processing and graph construction across approximately 1,500 non-redundant PISCES structures.
 - Model evaluation, ablation studies and permutation-based feature analysis.
 
 ### Finite-Volume Modelling of Breast Thermography
+
 Numerical modelling of heat transport in biological tissue using the Pennes bioheat equation.
 
 - 2D and 3D finite-volume solvers.
@@ -55,46 +60,48 @@ Numerical modelling of heat transport in biological tissue using the Pennes bioh
 
 ## Publications
 
-1. **Protein Contact Network Explorer: Topological Analysis of Protein Structures.**  
-   *Frontiers in Bioinformatics*, 2026.  
-   [DOI: 10.3389/fbinf.2026.1870542](https://doi.org/10.3389/fbinf.2026.1870542)
+**Protein Contact Network Explorer: Topological Analysis of Protein Structures.**
 
-## Manuscripts Under Review
+Ganapathy, A., Krishnan, S. V., & Isaac, A. E. (2026).
 
-- Finite-Volume Modeling and Identifiability of Static Breast Thermography — *Biomedical Signal Processing and Control*.
-- Proteostasis Network Disruption and Immunometabolic Rewiring in Autoimmunity — *Autoimmunity Reviews*.
+*Frontiers in Bioinformatics*.
+
+[DOI: 10.3389/fbinf.2026.1870542](https://doi.org/10.3389/fbinf.2026.1870542)
 
 ---
 
 ## Technical Stack
 
-**Languages:** Python, R, Java
+**Programming Languages**
 
-**Scientific Computing:** NumPy, SciPy, pandas, Matplotlib, scikit-learn
+Python · R · Java
 
-**Machine Learning:** PyTorch, PyTorch Geometric
+**Scientific Computing**
 
-**Computational Biology:** Biopython, NetworkX
+NumPy · SciPy · pandas · Matplotlib · scikit-learn
 
-**Simulation & Modelling:** GROMACS, Martini 3, COMSOL Multiphysics
+**Machine Learning**
 
-**Development:** Git, GitHub, Streamlit, Ubuntu
+PyTorch · PyTorch Geometric
 
----
+**Computational Biology**
 
-## Beyond Research
+Biopython · NetworkX
 
-- Raman Research Award, VIT (2026).
-- 1st place, Elucid 3.0 Hackathon (2026).
-- Best Presentation Award, All India iGEM Meet (2026).
-- Ranked 1st in B.Tech Biotechnology, AY 2025–26.
+**Simulation & Modelling**
+
+GROMACS · Martini 3 · COMSOL Multiphysics
+
+**Development**
+
+Git · GitHub · Streamlit · Ubuntu
 
 ---
 
 ## Connect
 
-- **Email:** akhurath.ganapathy2024@vitstudent.ac.in
-- **LinkedIn:** [Add LinkedIn URL]
+- **Email:** [akhurath2303@gmail.com](mailto:akhurath2303@gmail.com)
+- **LinkedIn:** [Akhurath Ganapathy](https://www.linkedin.com/in/akhurath-ganapathy-73b699346/)
 - **GitHub:** [@akhuuu2303](https://github.com/akhuuu2303)
 
 ---
