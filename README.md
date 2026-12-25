@@ -35,16 +35,19 @@ An open-source platform for constructing and analysing residue-level protein con
 - Published in *Frontiers in Bioinformatics* (2026).
 
 
+
 <p align="left">
   <a href="https://lactdr5rfibhg9m5tmamwg.streamlit.app/">
     <img src="https://raw.githubusercontent.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-/main/icon.png"
-         width="32" align="center" alt="PCNE"/>
-    &nbsp;Launch App
+         width="32" align="center" alt="Launch PCNE"/>
   </a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
+  &nbsp; Launch App
+  &nbsp;&nbsp; · &nbsp;&nbsp;
   <a href="https://github.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-">
-    GitHub Repo
+    <img src="https://img.icons8.com/ios-glyphs/50/181717/github.png"
+         width="20" align="center" alt="GitHub"/>
   </a>
+  &nbsp; GitHub Repo
 </p>
 
 
