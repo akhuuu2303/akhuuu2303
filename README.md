@@ -2,7 +2,7 @@
 
 # Akhurath Ganapathy
 
-### Computational Biology | Biophysics | Nanopore Design | Mathematical Modelling |
+### Computational Biology | Biophysics | Nanopore Design | Mathematical Modelling 
 
 Undergraduate researcher at **Vellore Institute of Technology**, working at the intersection of computational biology, physics and applied mathematics.
 
