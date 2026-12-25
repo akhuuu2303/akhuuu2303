@@ -34,19 +34,19 @@ An open-source platform for constructing and analysing residue-level protein con
 - Interactive 3D structural mapping using Python, Biopython, Streamlit and NetworkX.
 - Published in *Frontiers in Bioinformatics* (2026).
 
+
 <p align="left">
   <a href="https://lactdr5rfibhg9m5tmamwg.streamlit.app/">
     <img src="https://raw.githubusercontent.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-/main/icon.png"
-     width="32"
-     align="center"
-     alt="PCNE"/>
-    &nbsp;Launch PCNE
+         width="32" align="center" alt="PCNE"/>
+    &nbsp;Launch App
   </a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/akhuuu2303/Protein_Contact_Network_Explorer-PCNE-">
-    Source Code
+    GitHub Repo
   </a>
 </p>
+
 
 
 
