@@ -98,12 +98,20 @@ Git · GitHub · Streamlit · Ubuntu
 
 ---
 
+
 ## Connect
 
-- **Email:** [akhurath2303@gmail.com](mailto:akhurath2303@gmail.com)
-- **LinkedIn:** [Akhurath Ganapathy](https://www.linkedin.com/in/akhurath-ganapathy-73b699346/)
-- **GitHub:** [@akhuuu2303](https://github.com/akhuuu2303)
+<p align="left">
+  <a href="https://github.com/akhuuu2303">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/akhurath-ganapathy-73b699346/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:akhurath2303@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</p>
 
----
 
 *Interested in mechanistic approaches to understanding biological systems through physics, mathematics and computation.*
